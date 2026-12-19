@@ -12,7 +12,8 @@ RUN \
   apk add --no-cache \
     bash \
     flock \
-    iproute2 \
+    iproute2-minimal \
+    iproute2-ss \
     libqrencode-tools \
     nftables \
     openresolv \
